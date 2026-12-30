@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.3.0.60745 -->
+    <meta charset="utf-8">
+    <title>Main</title>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+
+
+
+<script>jQuery(function ($) {
+    'use strict';
+    if ($.fn.themeSlider) {
+        $(".art-slidecontainershutterstock_19883491").each(function () {
+            var slideContainer = $(this), tmp;
+            var inner = $(".art-slider-inner", slideContainer);
+            inner.children().filter("script").remove();
+            var helper = null;
+            
+            if ($.support.themeTransition) {
+                helper = new BackgroundHelper();
+                helper.init("fade", "next", $(".art-slide-item", inner).first().css($.support.themeTransition.prefix + "transition-duration"));
+                inner.children().each(function () {
+                    helper.processSlide($(this));
+                });
+
+                
+            } else if (browser.ie && browser.version <= 8) {
+                var slidesInfo = {
+".art-slideshutterstock_198834910": {
+    "bgimage" : "url('images/slideshutterstock_198834910.jpg')",
+    "bgposition": "0 0",
+    "images": "",
+    "positions": ""
+},
+".art-slideshutterstock_198834911": {
+    "bgimage" : "url('images/slideshutterstock_198834911.jpg')",
+    "bgposition": "0 0",
+    "images": "",
+    "positions": ""
+}
+                };
+                $.each(slidesInfo, function(selector, info) {
+                    processElementMultiplyBg(slideContainer.find(selector), info);
+                });
+            }
+
+            inner.children().eq(0).addClass("active");
+            slideContainer.themeSlider({
+                pause: 2600,
+                speed: 600,
+                repeat: true,
+                animation: "fade",
+                direction: "next",
+                navigator: slideContainer.siblings(".art-slidenavigatorshutterstock_19883491"),
+                helper: helper
+            });
+            
+                        
+        });
+    }
+});
+</script><style>.art-content .art-postcontent-0 .layout-item-0 { padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+
+.art-slidecontainershutterstock_19883491 {
+    position: relative;
+        width: 216px;
+    height: 144px;
+        }
+
+.default-responsive .art-header .art-slidecontainershutterstock_19883491,
+.responsive .art-header .art-slidecontainershutterstock_19883491
+{
+  position: absolute !important;
+}
+
+.responsive .art-pageslider .art-slidecontainershutterstock_19883491 {
+  position: absolute !important;
+}
+
+.art-slidecontainershutterstock_19883491 .art-slide-item
+{
+
+    -webkit-transform: rotate(0);
+    -moz-transform: rotate(0);
+    transform: rotate(0);
+}
+
+
+
+.art-slidecontainershutterstock_19883491 .art-slide-item {
+    -webkit-transition: 600ms ease-in-out opacity;
+    -moz-transition: 600ms ease-in-out opacity;
+    -ms-transition: 600ms ease-in-out opacity;
+    -o-transition: 600ms ease-in-out opacity;
+    transition: 600ms ease-in-out opacity;
+    position: absolute !important;
+    display: none;
+	left: 0;
+	top: 0;
+	opacity: 0;
+    width:  100%;
+    height: 100%;
+}
+
+.art-slidecontainershutterstock_19883491 .active, .art-slidecontainershutterstock_19883491 .next, .art-slidecontainershutterstock_19883491 .prev {
+    display: block;
+}
+
+.art-slidecontainershutterstock_19883491 .active {
+    opacity: 1;
+}
+
+.art-slidecontainershutterstock_19883491 .next, .art-slidecontainershutterstock_19883491 .prev {
+    width: 100%;
+}
+
+.art-slidecontainershutterstock_19883491 .next.forward, .art-slidecontainershutterstock_19883491 .prev.back {
+    opacity: 1;
+}
+
+.art-slidecontainershutterstock_19883491 .active.forward {
+    opacity: 0;
+}
+
+.art-slidecontainershutterstock_19883491 .active.back {
+    opacity: 0;
+}
+
+
+.art-slideshutterstock_198834910 {
+    background-image:  url('images/slideshutterstock_198834910.jpg');
+        /* background-size:  auto auto; */
+        background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+/* special setup for header/pageslider */
+.responsive .art-header .art-slideshutterstock_198834910 {
+    background-image:  url('images/slideshutterstock_198834910.jpg');
+    background-size: auto auto;
+    background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+.responsive .art-pageslider .art-slideshutterstock_198834910 {
+    background-image:  url('images/slideshutterstock_198834910.jpg');
+    background-size: auto auto;
+    background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+.default-responsive .art-header .art-slideshutterstock_198834910 {
+    background-image: url('images/slideshutterstock_198834910.jpg');
+    background-size: auto auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.default-responsive .art-pageslider .art-slideshutterstock_198834910 {
+    background-image: url('images/slideshutterstock_198834910.jpg');
+    background-size: auto auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+}.art-slideshutterstock_198834911 {
+    background-image:  url('images/slideshutterstock_198834911.jpg');
+        /* background-size:  auto auto; */
+        background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+/* special setup for header/pageslider */
+.responsive .art-header .art-slideshutterstock_198834911 {
+    background-image:  url('images/slideshutterstock_198834911.jpg');
+    background-size: auto auto;
+    background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+.responsive .art-pageslider .art-slideshutterstock_198834911 {
+    background-image:  url('images/slideshutterstock_198834911.jpg');
+    background-size: auto auto;
+    background-position:  center center;
+    background-repeat: no-repeat;
+}
+
+.default-responsive .art-header .art-slideshutterstock_198834911 {
+    background-image: url('images/slideshutterstock_198834911.jpg');
+    background-size: auto auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.default-responsive .art-pageslider .art-slideshutterstock_198834911 {
+    background-image: url('images/slideshutterstock_198834911.jpg');
+    background-size: auto auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.art-slidenavigatorshutterstock_19883491 {
+  display: inline-block;
+  position: absolute;
+  direction: ltr !important;
+  top: 120px;
+  left: 79.63%;
+  z-index: 101;
+  line-height: 0 !important;
+  -webkit-background-origin: border !important;
+  -moz-background-origin: border !important;
+  background-origin: border-box !important;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  text-align: center;
+    white-space: nowrap;
+    }
+.art-slidenavigatorshutterstock_19883491
+{
+background: #A4D5DF;background: -webkit-linear-gradient(top, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;background: -moz-linear-gradient(top, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;background: -o-linear-gradient(top, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;background: -ms-linear-gradient(top, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;-svg-background: linear-gradient(top, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;background: linear-gradient(to bottom, rgba(225, 241, 244, 0.6) 0, rgba(104, 186, 202, 0.6) 100%) no-repeat;
+-webkit-border-radius:4px;-moz-border-radius:4px;border-radius:4px;
+
+
+padding:7px;
+
+
+
+
+
+}
+.art-slidenavigatorshutterstock_19883491 > a
+{
+background: #307988;background: #307988;background: #307988;background: #307988;background: #307988;-svg-background: #307988;background: #307988;
+-webkit-border-radius:50%;-moz-border-radius:50%;border-radius:50%;
+
+
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+.art-slidenavigatorshutterstock_19883491 > a.active
+{
+background: #C6C7C6;background: #C6C7C6;background: #C6C7C6;background: #C6C7C6;background: #C6C7C6;-svg-background: #C6C7C6;background: #C6C7C6;
+-webkit-border-radius:50%;-moz-border-radius:50%;border-radius:50%;
+
+
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+.art-slidenavigatorshutterstock_19883491 > a:hover
+{
+background: #727472;background: #727472;background: #727472;background: #727472;background: #727472;-svg-background: #727472;background: #727472;
+-webkit-border-radius:50%;-moz-border-radius:50%;border-radius:50%;
+
+
+
+margin:0 10px 0 0;
+
+width: 10px;
+
+height: 10px;
+}
+
+</style></head>
+<body>
+<div id="art-main">
+    <div id="art-hmenu-bg" class="art-bar art-nav">
+    </div>
+<header class="art-header">
+
+    <div class="art-shapes">
+        
+            </div>
+<div class="art-slider art-slidecontainerheader" data-width="808" data-height="300">
+    <div class="art-slider-inner">
+<div class="art-slide-item art-slideheader0">
+
+
+</div>
+<div class="art-slide-item art-slideheader1">
+
+
+</div>
+<div class="art-slide-item art-slideheader2">
+
+
+</div>
+<div class="art-slide-item art-slideheader3">
+
+
+</div>
+<div class="art-slide-item art-slideheader4">
+
+
+</div>
+
+    </div>
+</div>
+<div class="art-slidenavigator art-slidenavigatorheader" data-left="1" data-top="1">
+<a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a>
+</div>
+
+
+
+
+
+
+
+                
+                    
+</header>
+<div class="art-sheet clearfix">
+<nav class="art-nav">
+    <div class="art-nav-inner">
+    <ul class="art-hmenu"><li><a href="home-2.html" class="active">Home</a></li><li><a href="home.html">Article</a><ul><li><a href="home/පරගණකයක-යන.html">පරිගණකයක් යනු</a></li><li><a href="home/පරගණක-ඉතහසය-history-of-computer.html">පරිගණක ඉතිහාසය (History of Computer)</a></li><li><a href="home/කතම-බදධය-artificial-intelligence.html">කෘතීම බුද්ධිය (Artificial Intelligence)</a></li><li><a href="home/පදගල-පරගණක-personal-computer.html">පුද්ගල පරිගණක (Personal Computer)</a></li><li><a href="home/මවපවරව-motherboard.html">මව්පුවරුව (Motherboard)</a></li><li><a href="home/පරගණක-කවන-computer-ports.html">පරිගණක කෙවෙනි (Computer Ports)</a></li><li><a href="home/පරගණක-කවන-computer-ports-2.html">පරිගණක කෙවෙනි (Computer Ports) 2</a></li></ul></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About Us</a></li></ul> 
+        </div>
+    </nav>
+<div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-sidebar1"><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Search</h3>
+        </div>
+        <div class="art-blockcontent"><div>
+  <form action="#" class="art-search" method="get" name="searchform">
+    <input type="text" value="" name="s" />
+    <input type="submit" value="Search" name="search" class="art-search-button" />
+  </form>
+</div></div>
+</div><div class="art-vmenublock clearfix">
+        <div class="art-vmenublockheader">
+            <h3 class="t">Navigation</h3>
+        </div>
+        <div class="art-vmenublockcontent">
+<ul class="art-vmenu"><li><a href="home-2.html" class="active">Home</a></li><li><a href="home.html">Article</a><ul><li><a href="home/පරගණකයක-යන.html">පරිගණකයක් යනු</a></li><li><a href="home/පරගණක-ඉතහසය-history-of-computer.html">පරිගණක ඉතිහාසය (History of Computer)</a></li><li><a href="home/කතම-බදධය-artificial-intelligence.html">කෘතීම බුද්ධිය (Artificial Intelligence)</a></li><li><a href="home/පදගල-පරගණක-personal-computer.html">පුද්ගල පරිගණක (Personal Computer)</a></li><li><a href="home/මවපවරව-motherboard.html">මව්පුවරුව (Motherboard)</a></li><li><a href="home/පරගණක-කවන-computer-ports.html">පරිගණක කෙවෙනි (Computer Ports)</a></li><li><a href="home/පරගණක-කවන-computer-ports-2.html">පරිගණක කෙවෙනි (Computer Ports) 2</a></li></ul></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About Us</a></li></ul>
+                
+        </div>
+</div></div>
+                        <div class="art-layout-cell art-content"><article class="art-post art-article">
+                                
+                                                
+                                <div class="art-postcontent art-postcontent-0 clearfix"><div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell layout-item-0" style="width: 50%" >
+        <p><img alt="" width="217" height="145" src="images/9-3.png" style="float: left;" class=""></p>
+    </div><div class="art-layout-cell layout-item-0" style="width: 50%" >
+        <p style="text-align: justify;"><span lang="SI-LK" style="font-size: 11pt; line-height: 115%; font-family: 'Nirmala UI', sans-serif;">පරිගණකයක් යනු වෙනස් ආකාරයක යන්ත්‍රයක් යනුවෙන්
+         සරලව හැදින්විය හැකියි. ඇයි පරිගණකයට වෙනස් විදියක යන්ත්‍රයක් කියන්නේ &nbsp;ඒකට හේතුව පරිගණකයට අනෙක් යන්ත්‍ර වලට කල නොහැකි
+         පරිගණකයටම අදාළ</span><span style="font-size: 11pt; line-height: 115%; font-family: 'Nirmala UI', sans-serif;">, <span lang="SI-LK">අනෙකුත් යන්ත්‍ර වලින් වෙනස් වන විශේෂ ලක්ෂණ බොහොමයක
+         තිබෙන නිසයි. ඒවා නම්</span>;</span><span style="font-weight: bold;"></span></p>
+    </div>
+    </div>
+</div>
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell layout-item-0" style="width: 50%" >
+        <p></p><div id="shutterstock_19883491" style="position: relative; display: inline-block; z-index: 0; margin: 5px;  border-width: 0px;  float: left;" class="art-collage">
+<div class="art-slider art-slidecontainershutterstock_19883491" data-width="216" data-height="144">
+    <div class="art-slider-inner">
+<div class="art-slide-item art-slideshutterstock_198834910" >
+
+
+</div>
+<div class="art-slide-item art-slideshutterstock_198834911" >
+
+
+</div>
+
+    </div>
+</div>
+<div class="art-slidenavigator art-slidenavigatorshutterstock_19883491" data-left="1" data-top="1">
+<a href="#" class="art-slidenavigatoritem"></a><a href="#" class="art-slidenavigatoritem"></a>
+</div>
+
+
+
+    </div>
+
+        
+        <p><br></p>
+    </div><div class="art-layout-cell layout-item-0" style="width: 50%" >
+        <p><span style="font-weight: bold;"><span style="font-size: 16px; color: #5DB5C6;">Team Members</span></span></p><p><span style="font-weight: bold;">H.H.Hirushan Harischandra</span></p><p><span style="font-weight: bold;">B.B.Y.Amarabandu&nbsp;</span></p><p><span style="font-weight: bold;">D.M.C.P. Dissanayake</span></p><p><span style="font-weight: bold;">H.A.I.D.Hettiarachchi</span></p><p><span style="font-weight: bold;">H.T.T.D.Saalindu &nbsp;</span></p><p><br></p><p><br></p><p><br></p>
+    </div>
+    </div>
+</div>
+</div>
+                                
+                
+
+</article></div>
+                    </div>
+                </div>
+            </div>
+    </div>
+<footer class="art-footer">
+  <div class="art-footer-inner">
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 34%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div>
+    </div>
+</div>
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 34%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div>
+    </div>
+</div>
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 34%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 33%">
+        <p><br></p>
+    </div>
+    </div>
+</div>
+
+    <p class="art-page-footer">
+        <span id="art-footnote-links"><a href="http://www.artisteer.com/" target="_blank">Web Template</a> created with Artisteer.</span>
+    </p>
+  </div>
+</footer>
+
+</div>
+
+
+</body></html>
